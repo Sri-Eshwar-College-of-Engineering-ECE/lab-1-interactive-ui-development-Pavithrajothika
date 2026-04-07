@@ -1,0 +1,31 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+header, footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+#data-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/*  Mobile Responsive */
+@media (max-width: 768px) {
+  #data-container {
+    grid-template-columns: 1fr;
+  }
+}
